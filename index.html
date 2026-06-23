@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+	  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Untitled Document</title>
+    <!-- Bootstrap -->
+	<link href="css/bootstrap-5.3.8.css" rel="stylesheet">
+	  <link href="css/thaodo.css" rel="stylesheet">
+	  
+	<!-- Include all compiled plugins (below), or include individual files as needed -->
+	<script src="js/popper-2.11.8.min.js"></script> 
+	<script src="js/bootstrap-5.3.8.js"></script>
+	  </head>
+  <body>
+	  <audio id="bgMusic" autoplay loop muted>
+    <source src="audio/audiomotdoi.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+window.onload = function() {
+    const music = document.getElementById("bgMusic");
+    music.muted = false;
+    music.play().catch(() => {});
+}
+</script>
+	  
+	  
+	  <div id="wedding-card-wrapper" class="container-fluid d-flex justify-content-center align-items-center">
+        
+        <div class="card-container text-center position-relative">
+            <img src="img/nhan.png" class="wax-seal" alt="Wax Seal">
+            
+            <div class="paper-content">
+                <h1 class="couple-name">Thành Đô</h1>
+                <h1 class="couple-name">Phương Thảo</h1>
+                <p class="invitation-text">Trân trọng kính mời</p>
+                <img src="img/pngtree-white-bow-on.png" class="ribbon-bow" alt="Ribbon">
+            </div>
+
+            <div class="action-hint">
+                <p>Nhấp vào màn hình để mở thiệp</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="js/popper-2.11.8.min.js"></script>
+    <script src="js/bootstrap-5.3.8.js"></script>
+	  <script>
+    // 1. Tìm vùng màn hình thiệp (wrapper)
+    const cardWrapper = document.getElementById('wedding-card-wrapper');
+    
+    // 2. Lắng nghe sự kiện khi người dùng nhấp chuột/chạm tay vào màn hình
+    cardWrapper.addEventListener('click', function() {
+        // 3. Chuyển hướng sang link thiệp mời khác (thay link của bạn vào đây)
+        window.location.href = "HAPPY WEDDING.html";
+    });
+</script>
+  </body>
+</html>
